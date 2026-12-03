@@ -73,3 +73,41 @@
     border: none;
     color: green;
 }
+.box3{
+    width: 1150px;
+    background-color: #F4F4F4;
+    margin-top: 5%;
+    margin-left: 4%;
+    padding: 2%;
+    position: relative;
+}
+.bx5{
+    padding-top: 5%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 40px;
+}
+.bx6 h1{
+    color: gold;
+}
+.bx6 span{
+    color:#757482;
+}
+.bx6 p{
+    color: #757482;
+}
+.bx8 p{
+    margin-top: 3%;
+    color: #757482;
+}
+.bx9{
+    margin-left: 50%;
+    margin-top: -30%;
+    position: relative;
+}
+.bx10{
+    margin-left: 75%;
+    margin-top: -25%;
+    position: relative;
+}
