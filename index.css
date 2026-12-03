@@ -144,3 +144,34 @@
     margin-top: -11%;
     height: 10%;
 }
+.box5{
+    text-align: center;
+    margin: 8% 5%;
+}
+.bx13{
+    margin-top: -50%;
+    color: white;
+    font-size: 20px;
+}
+.bx13 p{
+    padding: 1% 0%;
+}
+.bx13 img{
+    margin-top: 10%;
+}
+.bx14{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 14%;
+}
+.bx14 button{
+    width: 250px;
+    height: 68px;
+    background-color: gold;
+    border: none;
+}
+.bx15{
+    margin-top: -8%;
+    margin-right: 21%;
+}
