@@ -332,3 +332,35 @@
     color: #44803F;
     border: none;
 }
+.bx29{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.bx30{
+    background-color: #44803F;
+    color: white;
+    padding: 2%;
+    text-align: start;
+    width: 230px;
+    height:190px;
+}
+.bx30 h2{
+    color: gold;
+    padding: 2% 0%;
+}
+.bx30 p{
+    text-align: start;
+    padding-top: 20%;
+}
+.bx31{
+    margin: 4%;
+    font-size: 30px;
+}
+.bx31 span{
+    color: #4C4A5A;
+}
+.bx31 h1{
+    color: #44803F;
+}
