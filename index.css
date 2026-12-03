@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+}
+.box1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 3%;
+}
+.box1 span{
+    color: gray;
+}
+.bx1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
