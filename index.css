@@ -111,3 +111,36 @@
     margin-top: -25%;
     position: relative;
 }
+.box4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+}
+.bx11{
+    width: 342px;
+    height: 300px;
+    margin: 1% 0%;
+    padding: 2%;
+    background-color: #F4F4F4;
+}
+.bx11 h1{
+    padding: 2%;
+}
+.bx11 p{
+    padding: 2% ;
+}
+.z3{
+    margin-left: 45%;
+    margin-top: -15%;
+}
+.z2{
+    margin-left: 23%;
+}
+.z1{
+    margin-left: 27%;
+}
+.bx12{
+    margin-top: -11%;
+    height: 10%;
+}
